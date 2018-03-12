@@ -23,5 +23,7 @@ Multiple matches - specify your name
 Interactive mode (mostly for if you forget to specify an argument)
 ![](https://2.bp.blogspot.com/-v-8PFTq9PpE/WqZ0LgSM3mI/AAAAAAAACGM/aGM3o3gAtqoiGIF69_DUb2Zunx6kwC3QwCLcBGAs/s1600/usage3.png)
 
-
+## License
+Apache 2. 
+Free for personal and commercial use. No warranty, liability or support.
  
