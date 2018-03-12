@@ -10,7 +10,7 @@ You must have Android Debug Bridge installed, this is installed as part of of An
 
 ## Installation
 No installation necessary, apkautopull is a bash script, just clone the repo. 
-You may need to mark it as executable `chmod +x autopull`
+You may need to mark it as executable `chmod +x apkautopull`
 
 ## **Usage**
 
