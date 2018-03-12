@@ -17,8 +17,10 @@ There are two main modes to run in - auto and interactive. It is recommended to 
 
 ![](https://1.bp.blogspot.com/-jkMUZn0fad0/WqZ0LmG_PYI/AAAAAAAACGE/0lZEfensM7UsHeVyD-pxnY2feOQr6zrHgCLcBGAs/s1600/usage1.png)
 
+Multiple matches - specify your name
 ![]( https://3.bp.blogspot.com/-UFo6QD95OWI/WqZ0Lt7WycI/AAAAAAAACGI/pHBJDtIYnD8mQCXIXSrSc33zsuveAu3twCLcBGAs/s1600/usage2.png)
 
+Interactive mode (mostly for if you forget to specify an argument)
 ![](https://2.bp.blogspot.com/-v-8PFTq9PpE/WqZ0LgSM3mI/AAAAAAAACGM/aGM3o3gAtqoiGIF69_DUb2Zunx6kwC3QwCLcBGAs/s1600/usage3.png)
 
 
