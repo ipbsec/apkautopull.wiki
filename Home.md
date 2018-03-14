@@ -30,4 +30,11 @@ Interactive mode (mostly for if you forget to specify an argument)
 ## License
 Apache 2. 
 Free for personal and commercial use. No warranty, liability or support.
+
+## Upcoming Features
+* Pull multiple APKs (all APKS matching or partially name argument)
+* Pull all APKs
+
+##ChangeLog
+v1. initial. last update 13/3/18
  
