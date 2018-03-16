@@ -47,5 +47,6 @@ Free for personal and commercial use. No warranty, liability or support.
 * Pull all APKs
 
 ## ChangeLog
-v1. initial. last update 13/3/18
+v1. Initial. 13/3/18
+v2. Major rewrite. Added support for multiple files. 16/3/18
  
