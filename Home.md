@@ -1,4 +1,4 @@
-# APK Auto Pull
+# APK Auto Pull (v2.0)
 
 ## About this project
 
