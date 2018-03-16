@@ -14,7 +14,7 @@ You may need to mark it as executable `chmod +x apkautopull`
 
 ## **Usage**
 
-There are two main modes to run in - auto and interactive. It is recommended to use auto as it allows you to work with a single command. In either mode, you must specify a distinct name or part of the name of the application apk you want to pull, if that name is unique the apk will be pulled down to your current directory, if it is not unique you will be presented with a list of matches so you can refine your command and rerun.
+Specify a distinct name or part of the name of the application apk you want to pull, if that name is unique the apk will be pulled down to your current directory, if it is not unique you will be presented with a list of matches so you can refine your command and rerun or rerun with -m to pull matches
 
 Single file
 **`./apkautopull -s chrome`**
