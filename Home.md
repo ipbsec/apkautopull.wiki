@@ -14,8 +14,7 @@ APK Auto Pull is a simple bash script to reduce the manual work in pulling an AP
 You must have Android Debug Bridge installed, this is installed as part of of Android studio. You can read more on that here [Android Debug Bridge](https://developer.android.com/studio/command-line/adb.html)   
 
 ## Installation
-No installation necessary, apkautopull is a bash script, just clone the repo. 
-You may need to mark it as executable `chmod +x apkautopull`
+No installation necessary, apkautopull is a bash script, just clone the repo and mark the script as executable `chmod +x apkautopull`
 
 ## **Usage**
 
