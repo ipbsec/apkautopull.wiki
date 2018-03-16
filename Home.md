@@ -5,9 +5,9 @@
 APK Auto Pull is a simple bash script to reduce the manual work in pulling an APK from a connected Android device. It was born out of pulling the same set of APKs from a device multiple times a day.
 
 ## Features
-Pull single APK matching search term
-Pull all APKs matching search term
-Pull all APKS from device (use with caution) 
+* Pull single APK matching search term
+* Pull all APKs matching search term
+* Pull all APKS from device (use with caution) 
 
 ## Dependencies
 
