@@ -20,23 +20,23 @@ No installation necessary, apkautopull is a bash script, just clone the repo and
 
 Specify a distinct name or part of the name of the application apk you want to pull, if that name is unique the apk will be pulled down to your current directory, if it is not unique you will be presented with a list of matches so you can refine your command and rerun or rerun with -m to pull matches
 
-Single file
+**Single file**
 **`./apkautopull -s chrome`**
 
-All matching file
+**All matching file**
 **`./apkautopull -m bluetooth`**
 
-All files!
+**All files!**
 **`./apkautopull -a`**
 
+**Help**
+**`./apkautopull -h`**
 
-![](https://1.bp.blogspot.com/-jkMUZn0fad0/WqZ0LmG_PYI/AAAAAAAACGE/0lZEfensM7UsHeVyD-pxnY2feOQr6zrHgCLcBGAs/s1600/usage1.png)
+**Version**
+**`./apkautopull -v`**
 
-Multiple matches - specify your name
-![]( https://3.bp.blogspot.com/-UFo6QD95OWI/WqZ0Lt7WycI/AAAAAAAACGI/pHBJDtIYnD8mQCXIXSrSc33zsuveAu3twCLcBGAs/s1600/usage2.png)
 
-Interactive mode (mostly for if you forget to specify an argument)
-![](https://2.bp.blogspot.com/-v-8PFTq9PpE/WqZ0LgSM3mI/AAAAAAAACGM/aGM3o3gAtqoiGIF69_DUb2Zunx6kwC3QwCLcBGAs/s1600/usage3.png)
+
 
 ## License
 Apache 2. 
